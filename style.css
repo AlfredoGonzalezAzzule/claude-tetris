@@ -150,3 +150,32 @@ kbd {
 #restart-btn:hover {
   background: #9bbdff;
 }
+
+
+/* ---- Skins ---- */
+#skin-select {
+  background: #22223a;
+  color: #e0e0e0;
+  border: 1px solid #3a3a5a;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+body.skin-neon { background: #000; }
+body.skin-neon #board,
+body.skin-neon #next-canvas { background: #000; border-color: #0ff3; box-shadow: 0 0 20px #0ff3; }
+body.skin-neon .value { color: #0ff; text-shadow: 0 0 8px #0ff; }
+
+body.skin-pastel { background: #f3e9f5; color: #5a5060; }
+body.skin-pastel #board,
+body.skin-pastel #next-canvas { background: #fdf6f0; border-color: #e2d4e6; box-shadow: 0 0 30px rgba(120, 90, 130, 0.15); }
+body.skin-pastel .label { color: #a08aa8; }
+body.skin-pastel .value { color: #8a7ad0; }
+body.skin-pastel .controls li { color: #7a6f80; }
+
+body.skin-pixel { background: #101010; font-family: 'Courier New', Courier, monospace; }
+body.skin-pixel #board,
+body.skin-pixel #next-canvas { background: #1b1b1b; border-radius: 0; border: 2px solid #444; }
