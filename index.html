@@ -47,7 +47,35 @@
       <div class="overlay-box">
         <p id="overlay-title">GAME OVER</p>
         <p id="overlay-score"></p>
+        <div id="overlay-hs" class="hs-block hidden">
+          <div id="hs-entry" class="hs-entry hidden">
+            <label for="hs-name">¡Nuevo récord! Tu nombre:</label>
+            <input id="hs-name" type="text" maxlength="12" autocomplete="off" />
+            <button id="hs-save-btn" class="hs-btn">Guardar</button>
+          </div>
+          <table class="hs-table">
+          <thead><tr><th>#</th><th>Nombre</th><th>Puntos</th><th>Líneas</th><th>Combo</th></tr></thead>
+          <tbody id="overlay-hs-body"></tbody>
+        </table>
+        <p id="overlay-records" class="hs-records"></p>
+          <button class="hs-clear-btn hs-btn">Borrar records</button>
+        </div>
         <button id="restart-btn">Reiniciar</button>
+      </div>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <div class="overlay-box">
+        <p class="start-title">TETRIS</p>
+        <div class="hs-block">
+          <table class="hs-table">
+          <thead><tr><th>#</th><th>Nombre</th><th>Puntos</th><th>Líneas</th><th>Combo</th></tr></thead>
+          <tbody id="start-hs-body"></tbody>
+        </table>
+        <p id="start-records" class="hs-records"></p>
+          <button class="hs-clear-btn hs-btn">Borrar records</button>
+        </div>
+        <button id="start-btn">Jugar</button>
       </div>
     </div>
   </div>
